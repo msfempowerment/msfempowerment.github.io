@@ -128,3 +128,5 @@ Removed the approved review labels and dated milestone note from public copy. Pr
 The founder signature appears only on Home, inline after “cycles of empowerment.”
 
 The shared favicon.ico packages the transparent emblem at 16, 32, 48 and 64 pixels for browser tabs and bookmarks.
+
+Favicon refresh uses a versioned ICO URL and a matching 32px PNG for browser compatibility.
