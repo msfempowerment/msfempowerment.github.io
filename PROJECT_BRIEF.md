@@ -126,3 +126,5 @@ The shared header includes a gold speech bubble linking directly to the communit
 Removed the approved review labels and dated milestone note from public copy. Preserve milestone entries and status notices. Ask the founder before further removals.
 
 The founder signature appears only on Home, inline after “cycles of empowerment.”
+
+The shared favicon.ico packages the transparent emblem at 16, 32, 48 and 64 pixels for browser tabs and bookmarks.
