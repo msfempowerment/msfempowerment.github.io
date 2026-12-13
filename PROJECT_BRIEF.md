@@ -132,3 +132,5 @@ The shared favicon.ico packages the transparent emblem at 16, 32, 48 and 64 pixe
 Favicon refresh uses a versioned ICO URL and a matching 32px PNG for browser compatibility.
 
 Favicon v3 reduces transparent padding while retaining the full emblem at all four sizes.
+
+Favicon v4 uses the circular crest with a gold rim at full width, without the lettering below.
