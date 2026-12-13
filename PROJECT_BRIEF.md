@@ -56,7 +56,7 @@ Weights sum to 100; proposed estimates, subject to founder review. 4% shown in a
 Provide organizational mission, current development status, meaningful milestone history, last-updated dates, department-specific needs and contact routes, geographic expansion roadmap, future leadership directories and transparency center for verified governance, financial and impact reports when appropriate. No fictional endorsements, partnerships, staff, charitable deductions or active donation collection. No confidential information. Public contact links may use mailto; no sensitive intake forms, login portals, payment processing, clinical or legal record storage on static hosting. Future secure backend requirements must be addressed separately.
 
 Public email directory (all @msfempowerment.org):
-- jazzmin.ober — Founder (Jazzmin Ober, M.S.)
+- founder — Founder (Jazzmin Ober, M.S.)
 - info — General Inquiries
 - partnerships — Partnerships (not Strategic Partnerships)
 - outreach — Community Outreach
@@ -78,3 +78,51 @@ Public email directory (all @msfempowerment.org):
 
 ## First Codex task
 Read AGENTS.md and this brief, inspect index.html and both approved image assets, reproduce the current prototype in a local preview on a non-main review branch, test all navigation, check desktop/mobile layout and report any issues. Do not redesign, publish, merge or change DNS. Then await founder feedback and implement each requested revision without changing unrelated design/content.
+
+## December 12, 2026 — roadmap review update
+The founder reported 4% progress, superseding the illustrative figure for this preview. The six weighted segments and progress pin now appear within the roadmap on both pages. The original artwork remains intact. The figure is manually maintained, with milestone verification still pending.
+
+## December 12, 2026 — portfolio interactions
+Added a gold mouse spotlight, hover and focus feedback, reading progress, scroll reveals and a one-time roadmap count-up per render. Each stage segment opens its details. Reduced motion skips the spotlight and animations. The progress target remains founder-supplied. No external tracking or data feed was added.
+
+## December 12, 2026 — roadmap edges
+Replaced the framed border and shadow with a four-sided gradient fade into the page. The source artwork and interactive meter are unchanged.
+
+## December 12, 2026 — public milestone copy
+Keep development assistants and generation tools out of public website copy. The hosting milestone now describes only the repository and hosting setup.
+
+## December 12, 2026 — contact form
+The Contact page now maps 11 dropdown options to the public email directory. Visitors review and send drafts in their own email app. No form data is stored by the site. Direct server delivery requires a separate mail service.
+
+The contact form excludes the cursor spotlight and button hover glow while retaining keyboard focus outlines.
+
+Reduced the gold spotlight and hover shadows while preserving keyboard focus indicators.
+
+## December 12, 2026 — website colors
+Review draft uses gentle sage, champagne and blush gradients for panels and milestone details, with ivory contact fields. Layout and content remain unchanged.
+
+Roadmap stage cards expand independently and show the full milestone list immediately, without a scroll reveal delay.
+
+The campus entrance uses the header emblem in place of the lettering on both roadmap views. The original illustration is preserved beneath the sign.
+
+The entrance now shows a vector recreation of the founder’s skyline and handshake sign in assets/campus-sign.svg. The header remains unchanged.
+
+Campus signage now centers the transparent repository emblem between two pairs of curved dark green labels, with Empowerment following the arch below. This supersedes the skyline sign.
+
+Aligned the emblem and lettering with the entrance centerline, curved roofline and arch using shared perspective.
+
+The latest entrance reference supersedes the split lettering. The approved emblem sits above a two-line curved name and gold-trimmed emerald tagline.
+
+## Direct contact delivery
+The contact form replaces the email draft workflow. The founder supplied the Google Apps Script web app URL and the review form now posts to that deployment. Live delivery remains unverified because the cloud proxy blocked the empty validation request. Only use a public deployment URL. No visitor autoresponse or inbox access. The script accepts five inquiries per minute and 80 per UTC day across all departments. Run node contact/test.cjs for simulated routing tests. Confirm an actual submission and inbox receipt with permission before launch. Google Workspace aliases may share one mailbox.
+
+Contact form uses the shorter confidentiality notice and thanks visitors by naming the selected department after acceptance.
+
+## December 13, 2026 — community poll
+Get Involved includes the supplied Google Forms responder link and a responsive iframe below the six involvement cards. The full responder URL is configured with embedded=true. Public access remains unverified because the cloud proxy blocked Google Forms. No public results feed is connected.
+
+The shared header includes a gold speech bubble linking directly to the community poll in a new tab. The embedded poll uses the same URL.
+
+Removed the approved review labels and dated milestone note from public copy. Preserve milestone entries and status notices. Ask the founder before further removals.
+
+The founder signature appears only on Home, inline after “cycles of empowerment.”

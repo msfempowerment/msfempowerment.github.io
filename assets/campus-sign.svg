@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" preserveAspectRatio="none">
+<title>Multidisciplinary Service Foundation for Empowerment — Breaking Barriers. Transforming Cycles.</title>
+<defs>
+  <path id="name" d="M45 357 Q550 240 1055 357"/>
+  <path id="end" d="M280 369 Q550 337 820 369"/>
+  <path id="ribbon" d="M193 443 Q550 384 907 443"/>
+  <path id="motto" d="M193 454 Q550 395 907 454"/>
+  <linearGradient id="gold" x2="0" y2="1">
+    <stop stop-color="#fff3ad"/><stop offset=".48" stop-color="#ffc242"/><stop offset="1" stop-color="#a55b08"/>
+  </linearGradient>
+  <filter id="relief" x="-10%" y="-30%" width="120%" height="180%">
+    <feDropShadow dx="2" dy="4" stdDeviation="2" flood-color="#402007" flood-opacity=".65"/>
+  </filter>
+</defs>
+<g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle" filter="url(#relief)">
+  <g fill="#022d1e" font-size="57" font-weight="bold">
+    <text><textPath href="#name" startOffset="50%" textLength="935" lengthAdjust="spacingAndGlyphs">Multidisciplinary Service Foundation</textPath></text>
+    <text><textPath href="#end" startOffset="50%" textLength="481" lengthAdjust="spacingAndGlyphs"><tspan font-style="italic">for</tspan> Empowerment</textPath></text>
+  </g>
+  <path fill="url(#gold)" d="M112 389Q190 368 287 351V360Q192 372 112 389M988 389Q910 368 813 351V360Q908 372 988 389"/>
+  <g fill="none" stroke-linecap="round">
+    <use href="#ribbon" stroke="url(#gold)" stroke-width="57"/>
+    <use href="#ribbon" stroke="#003d2b" stroke-width="49"/>
+  </g>
+  <text fill="#ffe797" font-size="34" font-weight="bold"><textPath href="#motto" startOffset="50%" textLength="676" lengthAdjust="spacingAndGlyphs">Breaking Barriers. ✦ Transforming Cycles.</textPath></text>
+</g>
+</svg>
