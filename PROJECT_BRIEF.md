@@ -134,3 +134,5 @@ Favicon refresh uses a versioned ICO URL and a matching 32px PNG for browser com
 Favicon v3 reduces transparent padding while retaining the full emblem at all four sizes.
 
 Favicon v4 uses the circular crest with a gold rim at full width, without the lettering below.
+
+Mobile favicon support uses the approved crest in 192px and 512px PNGs, with an opaque emerald background for the 180px Apple touch icon.
