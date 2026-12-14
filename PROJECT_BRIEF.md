@@ -136,3 +136,5 @@ Favicon v3 reduces transparent padding while retaining the full emblem at all fo
 Favicon v4 uses the circular crest with a gold rim at full width, without the lettering below.
 
 Mobile favicon support uses the approved crest in 192px and 512px PNGs, with an opaque emerald background for the 180px Apple touch icon.
+
+Milestone history on the roadmap and transparency pages now describes public contact options and the website launch without technical setup details.
