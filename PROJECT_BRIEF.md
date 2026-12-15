@@ -140,3 +140,5 @@ Mobile favicon support uses the approved crest in 192px and 512px PNGs, with an 
 Milestone history on the roadmap and transparency pages now describes public contact options and the website launch without technical setup details.
 
 About Us offers the original one-page PDF for viewing or download after Our Vision.
+
+Homepage headline scales with its column to keep “Transforming cycles.” together.
