@@ -465,12 +465,23 @@ function setupCycleStudies(){
     if(!source) return;
     const r=source.getBoundingClientRect();
     const w=document.documentElement.clientWidth, h=window.innerHeight;
-    const gap=8, bw=box.offsetWidth, bh=box.offsetHeight;
+    const gap=8;
+    const leftList=source.matches('button[data-component^="inner-"]') && w>1000;
+    const beside=leftList && r.left>=395+2*gap;
+    const below=h-r.bottom>=r.top;
+    // When the outer margin is narrow, stay within the left column and clear the active row.
+    box.style.maxWidth=leftList ? Math.floor(r.right-gap)+'px' : '';
+    box.style.maxHeight=leftList && !beside
+      ? Math.max(120,(below?h-r.bottom:r.top)-2*gap)+'px' : '';
+    const bw=box.offsetWidth, bh=box.offsetHeight;
     const clamp=(v,max)=>Math.max(gap,Math.min(v,max-gap));
     let x=r.right+gap, y=r.top+(r.height-bh)/2;
     if(sheet.matches){
       x=(w-bw)/2;
       y=h-bh-gap;
+    }else if(leftList){
+      x=beside?r.left-bw-gap:r.right-bw;
+      if(!beside) y=below?r.bottom+gap:r.top-bh-gap;
     }else if(x+bw+gap>w){
       if(r.left>=bw+gap*2) x=r.left-bw-gap;
       else{
