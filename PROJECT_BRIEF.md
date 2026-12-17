@@ -142,3 +142,5 @@ Milestone history on the roadmap and transparency pages now describes public con
 About Us offers the original one-page PDF for viewing or download after Our Vision.
 
 Homepage headline scales with its column to keep “Transforming cycles.” together.
+
+The Movement follows About Us in the main navigation and presents the founder’s second-chance statement at #movement.
