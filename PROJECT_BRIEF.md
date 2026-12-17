@@ -146,3 +146,5 @@ Homepage headline scales with its column to keep “Transforming cycles.” toge
 The Movement follows About Us in the main navigation and presents the founder’s second-chance statement at #movement.
 
 The Movement review expands the existing statement with the proposed dual-cycle model, geographic adoption controls, institutional examples, impact levels and invitations. The declaration remains once at the end. Home, About Us, Get Involved and Partnerships now connect to this vision. Geographic nodes are illustrative. Keep documented partner data separate from illustrative points. The roadmap and progress remain independent. Google Forms URLs matched locally, but the network blocked external verification.
+
+Our Foundational Philosophy uses the same left margin as About Us at all widths.
