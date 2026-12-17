@@ -154,3 +154,5 @@ The Movement pairs the left-aligned philosophy with a transparent HTML diagram a
 The homepage network and both circular Movement models share the full header logo in their centers.
 
 Removed the evaluation disclaimer and “proposed” from the dual-cycle heading and explanation.
+
+The philosophy diagram now lists supporting frameworks for both branches, with outlined panels and the original Georgia initials.

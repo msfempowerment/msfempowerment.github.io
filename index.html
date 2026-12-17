@@ -120,31 +120,26 @@ body:has(#contact-form:hover) #spotlight{visibility:hidden}
 .mv-philosophy{display:grid;grid-template-columns:minmax(0,1fr) 49%;gap:3.5%;align-items:start}
 .mv-flow{margin:0;text-align:center;container-type:inline-size;color:#181518;font:15px/1.4 Arial,sans-serif}
 .mv-flow b{display:block;color:var(--emerald);font:bold 7cqi/1 Georgia,serif}
-.mv-flow b:after,.mv-flow strong:after{content:"";display:block;background:var(--gold);width:13cqi;height:2px;margin:1cqi auto}
-.mv-flow em{font-size:clamp(14px,3cqi,19px)}
-.mv-flow svg{display:block;width:100%;margin:1.2cqi auto;color:var(--gold)}
-.mv-branches{display:grid;grid-template-columns:1fr 1fr;gap:2cqi;text-align:left}
-.mv-branches>div{--tone:var(--emerald);border:1.5px solid var(--tone);border-radius:2cqi;overflow:hidden}
+.mv-flow em{display:block;margin-top:14px;font-size:16px}
+.mv-flow svg{display:block;width:76%;margin:9px auto;color:var(--gold)}
+.mv-branches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;text-align:left}
+.mv-branches>div{--tone:var(--emerald);border:1px solid var(--tone);border-radius:8px;padding:10px;display:grid;grid-template-rows:subgrid;grid-row:span 5;row-gap:12px}
 .mv-branches>div+div{--tone:var(--plum)}
-.mv-flow h3{font:bold clamp(16px,3.35cqi,22px)/1.2 Arial,sans-serif;background:var(--tone);color:white;padding:1.5cqi 2cqi;margin:0}
-.mv-flow strong{display:block;line-height:1.25;font-size:clamp(15px,2.72cqi,18px)}
-.mv-branches strong{margin:2cqi}
-.mv-branches strong:after{margin:1.5cqi 0;width:7cqi}
-.mv-flow ul{list-style:none;margin:0;padding:0 2cqi 2cqi;font-size:clamp(14px,2.55cqi,17px)}
-.mv-flow li{margin:.8cqi 0}
-.mv-result{border:1.5px solid var(--gold);border-radius:2.6cqi;width:92%;margin:auto;padding:1.6cqi 2cqi;text-wrap:balance}
-.mv-result strong{font-size:clamp(17px,3.35cqi,22px);color:var(--emerald)}
-@media(min-width:981px) and (min-height:640px){.mv-flow{position:sticky;top:3rem}}
+.mv-flow h3{font:normal 18px/1.3 Arial,sans-serif;color:var(--tone);margin:0}
+.mv-branches strong{border-bottom:1px solid var(--gold);padding-bottom:14px}
+.mv-flow ul{list-style:none;margin:0;padding:0;font-size:14px}
+.mv-flow li+li{margin-top:8px}
+.mv-flow h4{margin:0;border-top:1px solid var(--line);padding-top:13px;color:var(--muted);font:normal 14px/1.4 Arial,sans-serif}
+.mv-result{border:1px solid var(--gold);border-radius:8px;padding:13px 8px;text-wrap:balance;font-size:14px}
+.mv-result strong{display:block;font-size:16px;color:var(--emerald);margin-bottom:8px}
+@media(min-width:981px) and (min-height:740px){.mv-flow{position:sticky;top:3rem}}
 @media(max-width:980px){.mv-philosophy{grid-template-columns:100%;gap:24px}.mv-flow{width:min(100%,680px);justify-self:center}}
 @container (max-width:440px){
  .mv-branches{grid-template-columns:1fr;gap:10px}
  .mv-flow svg{display:none}
  .mv-branches:before,.mv-branches:after{content:"↓";text-align:center;font:bold 26px/1 Arial;color:var(--gold)}
  .mv-flow b{font-size:32px}
- .mv-flow h3{padding:8px 12px}
- .mv-branches strong{margin:10px 12px}
- .mv-flow ul{padding:0 12px 10px}
- .mv-result{width:100%;padding:12px;margin-top:8px}
+
 }
 .movement-close{margin-top:2rem;border-left:4px solid #d4a437;padding:1rem 1.4rem;background:#05382d;color:#fff5dc;font:1.35rem/1.45 Georgia,serif}
 .movement-close em{display:block;color:#ebc972;margin-top:.35rem}
@@ -302,9 +297,11 @@ const movement=()=>page('The Movement','<span class="movement-subtitle">Beyond a
 <svg aria-hidden="true" viewBox="0 0 500 32"><path d="M250 0V13M177 28V13H323V28M172 22L177 29 182 22M318 22L323 29 328 22" fill="none" stroke="currentColor" stroke-width="2"/></svg>
 <div class="mv-branches">
 <div><h3>The Organization</h3><strong>Individual-level transformation</strong>
-<ul><li>Multidisciplinary service delivery</li><li>Coordinated care</li><li>Reentry and reintegration</li><li>Individual empowerment</li></ul></div>
+<ul><li>Integrated service delivery</li><li>Coordinated care</li><li>Reentry and reintegration</li><li>Individual empowerment</li></ul>
+<h4>Supporting frameworks</h4><ul><li>Ecological systems theory</li><li>Social determinants of health</li><li>Empowerment theory</li></ul></div>
 <div><h3>The Movement</h3><strong>Systemic-level transformation</strong>
-<ul><li>Institutional partnerships</li><li>Second-chance practices</li><li>Reduction of stigma</li><li>Removal of structural barriers</li></ul></div>
+<ul><li>Institutional partnerships</li><li>Second-chance practices</li><li>Reduction of stigma</li><li>Removal of structural barriers</li></ul>
+<h4>Supporting frameworks</h4><ul><li>Collective impact</li><li>Collaborative governance</li><li>Systems change</li></ul></div>
 </div>
 <svg aria-hidden="true" viewBox="0 0 500 32"><path d="M180 0V14H320V0M250 14V29M245 23L250 30 255 23" fill="none" stroke="currentColor" stroke-width="2"/></svg>
 <div class="mv-result"><strong>Sustainable societal transformation</strong>Individual empowerment reinforced by institutional and community change.</div>
