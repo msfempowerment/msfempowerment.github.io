@@ -117,6 +117,35 @@ body:has(#contact-form:hover) #spotlight{visibility:hidden}
 @media(min-width:801px) and (max-width:1024px){.nav a{font-size:13px;padding-inline:clamp(5px,calc(5vw - 35px),14px)}}
 .movement-subtitle{font:italic clamp(1.35rem,2.5vw,2rem)/1.3 Georgia,serif;color:#ebc972}
 .movement-copy{line-height:1.75}
+.mv-philosophy{display:grid;grid-template-columns:minmax(0,1fr) 49%;gap:3.5%;align-items:start}
+.mv-flow{margin:0;text-align:center;container-type:inline-size;color:#181518;font:15px/1.4 Arial,sans-serif}
+.mv-flow b{display:block;color:var(--emerald);font:bold 7cqi/1 Georgia,serif}
+.mv-flow b:after,.mv-flow strong:after{content:"";display:block;background:var(--gold);width:13cqi;height:2px;margin:1cqi auto}
+.mv-flow em{font-size:clamp(14px,3cqi,19px)}
+.mv-flow svg{display:block;width:100%;margin:1.2cqi auto;color:var(--gold)}
+.mv-branches{display:grid;grid-template-columns:1fr 1fr;gap:2cqi;text-align:left}
+.mv-branches>div{--tone:var(--emerald);border:1.5px solid var(--tone);border-radius:2cqi;overflow:hidden}
+.mv-branches>div+div{--tone:var(--plum)}
+.mv-flow h3{font:bold clamp(16px,3.35cqi,22px)/1.2 Arial,sans-serif;background:var(--tone);color:white;padding:1.5cqi 2cqi;margin:0}
+.mv-flow strong{display:block;line-height:1.25;font-size:clamp(15px,2.72cqi,18px)}
+.mv-branches strong{margin:2cqi}
+.mv-branches strong:after{margin:1.5cqi 0;width:7cqi}
+.mv-flow ul{list-style:none;margin:0;padding:0 2cqi 2cqi;font-size:clamp(14px,2.55cqi,17px)}
+.mv-flow li{margin:.8cqi 0}
+.mv-result{border:1.5px solid var(--gold);border-radius:2.6cqi;width:92%;margin:auto;padding:1.6cqi 2cqi;text-wrap:balance}
+.mv-result strong{font-size:clamp(17px,3.35cqi,22px);color:var(--emerald)}
+@media(min-width:981px) and (min-height:640px){.mv-flow{position:sticky;top:3rem}}
+@media(max-width:980px){.mv-philosophy{grid-template-columns:100%;gap:24px}.mv-flow{width:min(100%,680px);justify-self:center}}
+@container (max-width:440px){
+ .mv-branches{grid-template-columns:1fr;gap:10px}
+ .mv-flow svg{display:none}
+ .mv-branches:before,.mv-branches:after{content:"↓";text-align:center;font:bold 26px/1 Arial;color:var(--gold)}
+ .mv-flow b{font-size:32px}
+ .mv-flow h3{padding:8px 12px}
+ .mv-branches strong{margin:10px 12px}
+ .mv-flow ul{padding:0 12px 10px}
+ .mv-result{width:100%;padding:12px;margin-top:8px}
+}
 .movement-close{margin-top:2rem;border-left:4px solid #d4a437;padding:1rem 1.4rem;background:#05382d;color:#fff5dc;font:1.35rem/1.45 Georgia,serif}
 .movement-close em{display:block;color:#ebc972;margin-top:.35rem}
 .mv-ivory{background:linear-gradient(110deg,var(--ivory),var(--paper));border-block:1px solid #d4a43755}
@@ -260,7 +289,7 @@ document.querySelector('main').addEventListener('click',event=>{
 });
 
 const movement=()=>page('The Movement','<span class="movement-subtitle">Beyond an Organization: A Movement for Second Chances</span>',`
-<article class="content movement-copy"><h2>Our Foundational Philosophy</h2>
+<div class="mv-philosophy"><article class="content movement-copy"><h2>Our Foundational Philosophy</h2>
 <p>The Multidisciplinary Service Foundation for Empowerment (M.S.F.E.) is envisioned not merely as a nonprofit service organization, but as the founding catalyst of a broader societal movement dedicated to advancing the philosophy of second chances.</p>
 <p>While the organization seeks to empower justice-impacted individuals through comprehensive multidisciplinary support, legitimate professional opportunities, and sustainable economic advancement, its overarching purpose extends beyond the direct provision of services.</p>
 <p>M.S.F.E. seeks to transform societal and institutional perceptions of individuals living with criminal records by challenging the notion that past criminal justice involvement should indefinitely determine an individual's access to education, credentialing, employment, professional advancement, financial security, and meaningful community participation.</p>
@@ -269,7 +298,19 @@ const movement=()=>page('The Movement','<span class="movement-subtitle">Beyond a
 <p>As individuals obtain meaningful professional qualifications, establish sustainable careers, strengthen their sense of self-worth, and demonstrate their capacity to contribute to society, their achievements may provide further evidence supporting the expansion of second-chance opportunities.</p>
 <p>The resulting model is intended to generate two interconnected, self-reinforcing cycles: one of individual empowerment and another of societal transformation.</p>
 <p>M.S.F.E.'s long-term vision is a society in which second chances are not exceptional acts of generosity, but an increasingly established principle of inclusion, opportunity, and human development.</p>
-</article>`)+`
+</article>
+<figure class="mv-flow" aria-label="How M.S.F.E. connects individual and systemic transformation">
+<b>M.S.F.E.</b><em>Breaking barriers. Transforming cycles.</em>
+<svg aria-hidden="true" viewBox="0 0 500 32"><path d="M250 0V13M177 28V13H323V28M172 22L177 29 182 22M318 22L323 29 328 22" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+<div class="mv-branches">
+<div><h3>The Organization</h3><strong>Individual-level transformation</strong>
+<ul><li>Multidisciplinary service delivery</li><li>Coordinated care</li><li>Reentry and reintegration</li><li>Individual empowerment</li></ul></div>
+<div><h3>The Movement</h3><strong>Systemic-level transformation</strong>
+<ul><li>Institutional partnerships</li><li>Second-chance practices</li><li>Reduction of stigma</li><li>Removal of structural barriers</li></ul></div>
+</div>
+<svg aria-hidden="true" viewBox="0 0 500 32"><path d="M180 0V14H320V0M250 14V29M245 23L250 30 255 23" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+<div class="mv-result"><strong>Sustainable societal transformation</strong>Individual empowerment reinforced by institutional and community change.</div>
+</figure></div>`)+`
 <section class="section mv-ivory"><div class="wrap">
 <div class="eyebrow">Proposed Dual-Cycle Model of Transformation</div>
 <h2>Two Interconnected Cycles of Transformation</h2>

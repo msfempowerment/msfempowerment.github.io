@@ -148,3 +148,5 @@ The Movement follows About Us in the main navigation and presents the founder’
 The Movement review expands the existing statement with the proposed dual-cycle model, geographic adoption controls, institutional examples, impact levels and invitations. The declaration remains once at the end. Home, About Us, Get Involved and Partnerships now connect to this vision. Geographic nodes are illustrative. Keep documented partner data separate from illustrative points. The roadmap and progress remain independent. Google Forms URLs matched locally, but the network blocked external verification.
 
 Our Foundational Philosophy uses the same left margin as About Us at all widths.
+
+The Movement pairs the left-aligned philosophy with a transparent HTML diagram and SVG connectors. On smaller screens it follows the text.
