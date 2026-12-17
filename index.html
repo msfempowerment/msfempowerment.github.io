@@ -232,10 +232,8 @@ const reachLevels=[
 ];
 // Both diagrams start at twelve o'clock and proceed clockwise.
 const orbitPoint=(radius,angle)=>[radius*Math.sin(angle),-radius*Math.cos(angle)].map(n=>n.toFixed(2));
-const mvHub=`<circle r="63" fill="var(--midnight)" stroke="var(--gold)" stroke-width="3"/>
-<circle r="56" fill="none" stroke="#d4a43770"/>
-<text y="7" text-anchor="middle" fill="var(--ivory)" font-family="Georgia,serif" font-size="21" font-weight="bold">M.S.F.E.</text>
-<path fill="var(--gold)" d="M0 -38l3 9 9 3-9 3-3 9-3-9-9-3 9-3zM-28 24L0 22 28 24 0 26Z"/>`;
+const mvHub=`<circle r="71" fill="var(--midnight)" stroke="var(--gold)" stroke-width="3"/>
+<image href="${document.querySelector('.brand-home img').src}" x="-60" y="-63" width="120" height="120"/>`;
 function cycleGraphic(){
   const step=2*Math.PI/7;
   const loops=[111,192].map((r,j)=>`<g fill="var(--${j?'plum':'emerald'})">
