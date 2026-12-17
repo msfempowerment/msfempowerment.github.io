@@ -150,3 +150,5 @@ The Movement review expands the existing statement with the proposed dual-cycle 
 Our Foundational Philosophy uses the same left margin as About Us at all widths.
 
 The Movement pairs the left-aligned philosophy with a transparent HTML diagram and SVG connectors. On smaller screens it follows the text.
+
+The homepage network and both circular Movement models share the full header logo in their centers.
