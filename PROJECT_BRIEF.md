@@ -156,3 +156,5 @@ The homepage network and both circular Movement models share the full header log
 Removed the evaluation disclaimer and “proposed” from the dual-cycle heading and explanation.
 
 The philosophy diagram now lists supporting frameworks for both branches, with outlined panels and the original Georgia initials.
+
+Dual-Cycle Model research uses one shared nonmodal dialog and the supplied 14 study summaries, instruction and transparency note. The diagram and lists retain their dimensions. All 19 citation URLs matched the brief. Separate-tab behavior tested locally, external availability unverified due to network restrictions.
