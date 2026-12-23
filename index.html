@@ -161,12 +161,11 @@ body:has(#contact-form:hover) #spotlight{visibility:hidden}
 .mv-model>div{--ring:var(--emerald);align-self:start}
 .mv-model>div:last-child{--ring:var(--plum)}
 .mv-model h3,.mv-model .eyebrow{color:var(--ring)}
-.mv-list{padding:0;list-style:none;counter-reset:stage}
-.mv-list li{margin:.75rem 0}
-.mv-list button{display:flex;align-items:baseline;gap:10px;width:100%;text-align:left;background:none;border:0;padding:0;color:inherit;font:inherit;font-size:.95rem;line-height:1.4}
+.mv-list{padding:0;list-style:none}
+.mv-list li{display:flex;align-items:baseline;gap:10px;margin:.75rem 0;font-size:.95rem;line-height:1.4}
+.mv-list button{flex:0 0 1.65rem;border:0;padding:0;border-radius:50%;color:white;background:var(--ring);font:inherit;font-weight:bold;line-height:1.65rem}
 .mv-model [data-component]{cursor:pointer}
-.mv-list button.study-highlight{color:var(--ring);background:#d4a4371c;border-radius:12px 4px 4px 12px}
-.mv-list button.study-highlight:before,.mv-list button:focus-visible:before{box-shadow:0 0 0 2px var(--gold)}
+.mv-list button.study-highlight,.mv-list button:focus-visible{box-shadow:0 0 0 2px var(--gold)}
 .mv-model g:is(.study-highlight,:focus-visible) circle{stroke:var(--gold);stroke-width:4}
 .mv-model g:focus-visible{outline:2px solid var(--midnight);outline-offset:2px}
 .study-guide,.study-note{font-size:.9rem;line-height:1.5;color:var(--muted)}
@@ -188,7 +187,6 @@ body:has(#contact-form:hover) #spotlight{visibility:hidden}
  #cycle-study{transition:opacity .15s,visibility 0s .15s}
 }
 
-.mv-list button:before{counter-increment:stage;content:counter(stage);color:white;background:var(--ring);flex:0 0 1.65rem;line-height:1.65rem;border-radius:50%;text-align:center;font-weight:bold}
 .mv-sectors{grid-template-columns:repeat(6,1fr);align-items:stretch;gap:16px;margin:28px 0}
 .mv-sectors .panel{grid-column:span 2}
 .mv-sectors .panel:nth-child(n+4){grid-column:span 3}
@@ -425,7 +423,7 @@ function researchTrigger(cycle,number){
   return `data-component="${id}" aria-label="${cycle} cycle ${number}. ${cycleStudies[id].title}. Show supporting research" aria-haspopup="dialog" aria-controls="cycle-study" aria-expanded="false"`;
 }
 function cycleList(cycle){
-  return Array.from({length:7},(_,i)=>`<li><button type="button" ${researchTrigger(cycle,i+1)}>${cycleStudies[cycle+'-'+(i+1)].title}.</button></li>`).join('');
+  return Array.from({length:7},(_,i)=>`<li><button type="button" ${researchTrigger(cycle,i+1)}>${i+1}</button><span>${cycleStudies[cycle+'-'+(i+1)].title}.</span></li>`).join('');
 }
 
 // One nonmodal dialog outside the routed content, with delegated triggers.
@@ -460,7 +458,7 @@ function setupCycleStudies(){
   }
   function position(){
     if(!source) return;
-    const r=source.getBoundingClientRect();
+    const r=(source.closest("li") || source).getBoundingClientRect();
     const w=document.documentElement.clientWidth, h=window.innerHeight;
     const gap=8;
     const leftList=source.matches('button[data-component^="inner-"]') && w>1000;
@@ -635,7 +633,7 @@ const movement=()=>page('The Movement','<span class="movement-subtitle">Beyond a
 <div class="eyebrow">Dual-Cycle Model of Transformation</div>
 <h2>Two Interconnected Cycles of Transformation</h2>
 <p class="content">The Cycle of Individual Empowerment seeks to transform individual opportunities, identities, and life outcomes. The Cycle of Societal Transformation seeks to transform the institutional and societal environments in which those opportunities exist. Together, these cycles are intended to generate mutually reinforcing benefits.</p>
-<p class="study-guide">Select any numbered component to explore its supporting research.</p>
+<p class="study-guide">Select a number to explore its supporting research.</p>
 <div class="mv-model">
 <div><div class="eyebrow">Inner cycle</div><h3>Individual Empowerment</h3><ol class="mv-list">${cycleList('inner')}</ol></div>
 ${cycleGraphic()}
